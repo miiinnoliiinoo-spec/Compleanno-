@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buon Compleanno Amore</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fbe9e7, #fff3e0);
+      overflow: hidden;
+    }
+    .card {
+      text-align: center;
+      padding: 20px;
+      max-width: 400px;
+      background: #ffffffdd;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      animation: fadeIn 2s ease forwards;
+    }
+    .card img {
+      max-width: 120px;
+      margin: 10px;
+      animation: float 3s ease-in-out infinite;
+    }
+    h1 {
+      color: #c2185b;
+      margin-bottom: 10px;
+      font-size: 1.8em;
+      animation: slideDown 2s ease forwards;
+    }
+    p {
+      color: #444;
+      font-size: 1.1em;
+      line-height: 1.4;
+      opacity: 0;
+      animation: fadeText 1s ease forwards;
+    }
+    p:nth-of-type(1) { animation-delay: 1s; }
+    p:nth-of-type(2) { animation-delay: 2.5s; }
+    p:nth-of-type(3) { animation-delay: 4s; }
+    p:nth-of-type(4) { animation-delay: 5.5s; }@keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes slideDown {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes fadeText {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎉 Buon Compleanno Amore 🎉</h1>
+    <div>
+      <img src="https://img.icons8.com/ios-filled/200/000000/iphone14-pro.png" alt="iPhone">
+      <img src="https://img.icons8.com/emoji/96/poodle.png" alt="Maggie">
+      <img src="https://img.icons8.com/emoji/96/pregnant-woman-light-skin-tone.png" alt="Bimba in arrivo">
+    </div>
+    <p>Con amore, tuo marito, Maggie e la tua bimba.</p>
+    <p>La tua famiglia che ti ama immensamente.</p>
+    <p>La nostra casa, il nostro punto fermo.</p>
+    <p>Sono pazzo di te. ❤️</p>
+  </div>
+</body>
+</html>
